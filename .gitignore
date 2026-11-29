@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.rsuser
+*.pubxml.user
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+
+# Aurea.CP local data
+Data/
+Config/
+Backup/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Microsoft Office temporary files
+~$*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Archive files
+*.zip
+*.7z

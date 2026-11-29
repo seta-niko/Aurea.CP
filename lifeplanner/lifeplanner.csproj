@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+
+		<!-- アプリケーション製品情報 -->
+		<AssemblyName>Aurea.CP</AssemblyName>
+		<RootNamespace>lifeplanner</RootNamespace>
+		<Product>Aurea.CP</Product>
+		<AssemblyTitle>Aurea.CP</AssemblyTitle>
+		<Description>資金計画・収支管理アプリケーション</Description>
+		<Version>0.0.0</Version>
+		<AssemblyVersion>0.0.0.0</AssemblyVersion>
+		<FileVersion>0.0.0.0</FileVersion>
+		<ApplicationIcon>Resources\AureaIcon.ico</ApplicationIcon>
+
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="ClosedXML" Version="0.105.1" />
+	</ItemGroup>
+
+	<!-- タイトルロゴ・アイコン画像 -->
+	<ItemGroup>
+		<EmbeddedResource Include="Resources\AureaLogo.jpg">
+			<LogicalName>lifeplanner.Resources.AureaLogo.jpg</LogicalName>
+		</EmbeddedResource>
+
+		<EmbeddedResource Include="Resources\AureaIcon.ico">
+			<LogicalName>lifeplanner.Resources.AureaIcon.ico</LogicalName>
+		</EmbeddedResource>
+	</ItemGroup>
+
+</Project>
